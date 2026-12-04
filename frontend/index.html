@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Web Scraper</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Web Scraper</h1>
+        <p>Discover information with our intelligent web scraper</p>
+    </header>
+
+    <main>
+
+        <!-- OLD FEATURE: Book Scraper -->
+        <section class="search-section">
+
+            <h2>Book Collection</h2>
+
+            <p>Extract book details from Books to Scrape website.</p>
+
+            <button id="scrapeBtn">Scrape Books</button>
+
+            <p id="status"></p>
+
+        </section>
+
+
+        <!-- NEW FEATURE: Custom Website Scraper -->
+        <section class="search-section">
+
+            <h2>Scrape Any Website</h2>
+
+            <p>Enter a website URL to extract its information.</p>
+
+            <div class="chat-input-area">
+
+                <input
+                    type="url"
+                    id="customUrl"
+                    placeholder="Enter website URL (e.g. https://example.com)"
+                >
+
+                <button id="scrapeWebsiteBtn">Scrape Website</button>
+
+            </div>
+
+            <p id="websiteStatus"></p>
+
+        </section>
+
+
+        <!-- NEW FEATURE: Custom Website Results -->
+        <section class="results-section">
+
+            <div class="results-heading">
+
+                <h2 id="websiteTitle">Website Results</h2>
+
+                <span id="websiteCount">0 Items Found</span>
+
+            </div>
+
+            <div id="websiteContainer" class="books-container">
+
+                <p class="placeholder">
+                    Enter a website URL and click "Scrape Website"
+                    to display its information.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- OLD FEATURE: Book Results -->
+        <section class="results-section" id="booksSection">
+
+            <div class="results-heading">
+
+                <h2>Scraped Books</h2>
+
+                <span id="bookCount">0 Books Found</span>
+
+            </div>
+
+            <div id="booksContainer" class="books-container">
+
+                <p class="placeholder">
+                    Click "Scrape Books" to display book information.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- NEW FEATURE: Individual Book Details -->
+        <section class="results-section" id="bookDetails" style="display: none;">
+
+            <button id="backToBooks">← Back to Books</button>
+
+            <div id="bookDetailsContent"></div>
+
+        </section>
+
+
+        <!-- OLD FEATURE: AI Chatbot -->
+        <section class="chatbot-section">
+
+            <h2>AI Book Assistant</h2>
+
+            <p>Ask questions about the books we have scraped.</p>
+
+            <div id="chatMessages" class="chat-messages">
+
+                <div class="bot-message">
+                    Hello! I'm your AI Book Assistant. Scrape some books
+                    and then ask me anything about them!
+                </div>
+
+            </div>
+
+            <div class="chat-input-area">
+
+                <input
+                    type="text"
+                    id="userQuestion"
+                    placeholder="Ask something about the books..."
+                >
+
+                <button id="sendBtn">Send</button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Smart Web Scraper & AI Assistant | 2026</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
